@@ -23,7 +23,7 @@ export default function RootLayout({ children }) {
       lang="en"
       className="h-full antialiased dark"
     >
-      <body className="min-h-full flex flex-col bg-[#080A10] text-[#F3F5FF] selection:bg-[#8B8DFF]/30 selection:text-white font-sans">
+      <body className="min-h-full flex flex-col bg-[#0B0D0F] text-[#F5F2E9] selection:bg-[#F5C542]/30 selection:text-white font-sans">
         <Navbar />
         <div className="flex-1 flex flex-col">{children}</div>
         <Footer />

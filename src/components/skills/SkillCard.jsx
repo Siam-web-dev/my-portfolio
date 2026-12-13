@@ -5,10 +5,10 @@ export default function SkillCard({ skill }) {
   const isFamiliar = skill.status === "Familiar";
 
   return (
-    <div className="p-5 rounded-2xl bg-[#111521] border border-white/[0.08] hover:border-[#8B8DFF]/40 transition-all duration-200 hover:-translate-y-0.5 group flex flex-col justify-between space-y-3">
+    <div className="p-5 rounded-2xl bg-[#171A1D] border border-white/[0.08] hover:border-[#F5C542]/40 transition-all duration-200 hover:-translate-y-0.5 group flex flex-col justify-between space-y-3">
       <div>
         <div className="flex items-start justify-between gap-2 mb-2">
-          <h4 className="text-base font-bold text-[#F3F5FF] group-hover:text-white transition-colors">
+          <h4 className="text-base font-bold text-[#F5F2E9] group-hover:text-white transition-colors">
             {skill.name}
           </h4>
           <span
@@ -24,15 +24,15 @@ export default function SkillCard({ skill }) {
           </span>
         </div>
 
-        <p className="text-xs text-[#9BA3B8] leading-relaxed">
+        <p className="text-xs text-[#A5A5A5] leading-relaxed">
           {skill.description}
         </p>
       </div>
 
       {skill.badge && (
-        <div className="pt-2 border-t border-white/[0.05] flex items-center justify-between text-[11px] text-[#9BA3B8]">
+        <div className="pt-2 border-t border-white/[0.05] flex items-center justify-between text-[11px] text-[#A5A5A5]">
           <span className="font-mono text-white/40">Category:</span>
-          <span className="text-[#8B8DFF] font-medium">{skill.badge}</span>
+          <span className="text-[#F5C542] font-medium">{skill.badge}</span>
         </div>
       )}
     </div>

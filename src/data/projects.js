@@ -1,6 +1,130 @@
 export const projectsData = [
   {
     id: "1",
+    slug: "pizzahub",
+    title: "PizzaHub",
+    shortDescription:
+      "A full-stack pizza ordering and delivery platform with product & order management, role-based access (Customer, Vendor, Admin), and vendor subscriptions.",
+    description:
+      "PizzaHub is a full-stack pizza ordering and delivery web application backed by an Express.js and MongoDB server. It implements full CRUD operations, role-based access control across Customer, Vendor, and Admin roles, and subscription functionality for vendors.",
+    category: "Full-Stack Web App",
+    technologies: [
+      "Next.js",
+      "React",
+      "Express.js",
+      "Node.js",
+      "MongoDB",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://pizzahub-two-fawn.vercel.app/",
+    githubUrl: "https://github.com/Siam-web-dev/pizzahub",
+    image: "/images/projects/pizzahub.png",
+    featured: true,
+    status: "Live",
+    highlights: [
+      "Role-based access control (Customer, Vendor, Admin)",
+      "Vendor subscription system & management",
+      "Full CRUD operations via Express.js & MongoDB backend",
+    ],
+    purpose:
+      "Multi-vendor food ordering platforms require distinct workflows for customers browsing menus, vendors managing their storefronts and subscriptions, and admins overseeing the ecosystem. PizzaHub was built to deliver a complete full-stack solution with secure role-based permissions and real database persistence.",
+    features: [
+      {
+        title: "Role-Based Access Control",
+        description:
+          "Dedicated permissions and dashboards tailored for Customer, Vendor, and Admin accounts.",
+      },
+      {
+        title: "Vendor Subscription System",
+        description:
+          "Subscription plans built for vendors to activate and manage their store presence on the platform.",
+      },
+      {
+        title: "Full CRUD Operations",
+        description:
+          "Create, read, update, and delete products, orders, and user data seamlessly through backend APIs.",
+      },
+      {
+        title: "Express.js & MongoDB Backend",
+        description:
+          "Connected Next.js frontend with a structured Node.js/Express.js server and MongoDB database.",
+      },
+    ],
+    challenges: [
+      "Designing clean role-based authorization boundaries for Customer, Vendor, and Admin workflows.",
+      "Integrating vendor subscription status with product listing and order management endpoints.",
+      "Maintaining responsive, intuitive dashboards across all three user roles.",
+    ],
+    learnings: [
+      "Architecting full-stack REST APIs with Express.js, Node.js, and MongoDB.",
+      "Implementing Role-Based Access Control (RBAC) across frontend routes and backend APIs.",
+      "Managing end-to-end CRUD workflows and subscription logic in a Next.js application.",
+    ],
+  },
+  {
+    id: "2",
+    slug: "social-development-platform",
+    title: "Social Development Platform",
+    shortDescription:
+      "A full-stack community event management system for creating, discovering, joining, and managing social development and volunteer events.",
+    description:
+      "Social Development Platform is a full-stack community web application powered by a dedicated Express.js backend server, MongoDB, and JWT authentication. Users can create events, join volunteer activities, track joined events, and perform full CRUD operations through protected API routes.",
+    category: "Full-Stack Web App",
+    technologies: [
+      "Next.js",
+      "React",
+      "Express.js",
+      "Node.js",
+      "MongoDB",
+      "JWT",
+    ],
+    liveUrl: "https://social-dev-platform-client.vercel.app/",
+    githubUrl: "https://github.com/Siam-web-dev/social-dev-platform-server",
+    image: "/images/projects/social-dev-platform.png",
+    featured: true,
+    status: "Live",
+    highlights: [
+      "Full CRUD operations for community & volunteer events",
+      "Dedicated Express.js REST API server with JWT-protected routes",
+      "Create events, join activities, and track joined events",
+    ],
+    purpose:
+      "Organizing local social development and volunteer drives often relies on scattered social media posts without clear participation tracking. This platform provides a centralized, authenticated space where organizers can publish events and community members can discover, join, and manage their activities.",
+    features: [
+      {
+        title: "Event Creation & CRUD",
+        description:
+          "Organizers can create, update, and manage social development events backed by MongoDB.",
+      },
+      {
+        title: "Activity Discovery & Joining",
+        description:
+          "Community members can browse upcoming initiatives, join activities, and track their joined events.",
+      },
+      {
+        title: "Dedicated Express.js Server",
+        description:
+          "RESTful backend server handling data validation, business logic, and database queries.",
+      },
+      {
+        title: "JWT Protected Routes",
+        description:
+          "Authenticated API endpoints using JSON Web Tokens to keep user actions and event data secure.",
+      },
+    ],
+    challenges: [
+      "Securing backend CRUD endpoints with JWT authentication and authorization checks.",
+      "Synchronizing client-side event participation state with MongoDB updates.",
+      "Structuring a clean separation between the Next.js client and Express.js backend server.",
+    ],
+    learnings: [
+      "Building protected REST APIs using Express.js, Node.js, and JWT.",
+      "Modeling event and participant documents effectively in MongoDB.",
+      "Deploying and connecting decoupled frontend and backend services.",
+    ],
+  },
+  {
+    id: "3",
     slug: "fit-log",
     title: "Fit Log",
     shortDescription:
@@ -56,7 +180,7 @@ export const projectsData = [
     ],
   },
   {
-    id: "2",
+    id: "4",
     slug: "fresh-mart",
     title: "Fresh Mart",
     shortDescription:
@@ -72,7 +196,7 @@ export const projectsData = [
     liveUrl: "https://siam-web-dev.github.io/fresh_mart/",
     githubUrl: "https://github.com/siam-web-dev/fresh_mart",
     image: "/images/projects/fresh-mart.png",
-    featured: true,
+    featured: false,
     status: "Live",
     highlights: [
       "Grocery shopping interface",
@@ -111,7 +235,7 @@ export const projectsData = [
     ],
   },
   {
-    id: "3",
+    id: "5",
     slug: "devstack",
     title: "DevStack",
     shortDescription:
@@ -127,7 +251,7 @@ export const projectsData = [
     liveUrl: "https://dev-stack-ashy-one.vercel.app/",
     githubUrl: "",
     image: "/images/projects/devstack.png",
-    featured: true,
+    featured: false,
     status: "Live",
     highlights: [
       "Technology-focused interface",

@@ -27,7 +27,7 @@ export default function ContactMethods() {
       value: profileData.phone || "01761991079",
       href: `tel:${profileData.phoneTel || profileData.phone}`,
       icon: Phone,
-      accent: "#69E4F3",
+      accent: "#F5F2E9",
       actionText: "Call Now",
     },
     {
@@ -35,7 +35,7 @@ export default function ContactMethods() {
       value: profileData.email || "ksiam9193@gmail.com",
       href: `mailto:${profileData.email}`,
       icon: Mail,
-      accent: "#8B8DFF",
+      accent: "#F5C542",
       actionText: "Send Email",
     },
     {
@@ -58,8 +58,8 @@ export default function ContactMethods() {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-lg font-bold text-[#F3F5FF] mb-4 flex items-center gap-2">
-        <MessageSquareCode className="w-5 h-5 text-[#8B8DFF]" />
+      <h3 className="text-lg font-bold text-[#F5F2E9] mb-4 flex items-center gap-2">
+        <MessageSquareCode className="w-5 h-5 text-[#F5C542]" />
         <span>Direct Communication Channels</span>
       </h3>
 
@@ -69,7 +69,7 @@ export default function ContactMethods() {
           return (
             <div
               key={method.name}
-              className="p-5 rounded-2xl bg-[#111521] border border-white/[0.08] hover:border-[#8B8DFF]/40 transition-colors flex items-center justify-between gap-4 group"
+              className="p-5 rounded-2xl bg-[#171A1D] border border-white/[0.08] hover:border-[#F5C542]/40 transition-colors flex items-center justify-between gap-4 group"
             >
               <div className="flex items-center gap-3.5 min-w-0">
                 <div
@@ -79,10 +79,10 @@ export default function ContactMethods() {
                   <Icon className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <div className="text-xs font-mono uppercase tracking-wider text-[#9BA3B8]">
+                  <div className="text-xs font-mono uppercase tracking-wider text-[#A5A5A5]">
                     {method.name}
                   </div>
-                  <div className="text-sm font-medium text-[#F3F5FF] truncate mt-0.5">
+                  <div className="text-sm font-medium text-[#F5F2E9] truncate mt-0.5">
                     {method.value}
                   </div>
                 </div>
@@ -94,14 +94,14 @@ export default function ContactMethods() {
                   download={method.download}
                   target={method.download ? undefined : (method.href.startsWith("http") ? "_blank" : undefined)}
                   rel={method.download ? undefined : (method.href.startsWith("http") ? "noopener noreferrer" : undefined)}
-                  className="p-2 rounded-xl text-[#9BA3B8] hover:text-white hover:bg-white/5 transition-colors flex-shrink-0"
+                  className="p-2 rounded-xl text-[#A5A5A5] hover:text-white hover:bg-white/5 transition-colors flex-shrink-0"
                   aria-label={method.actionText}
                   title={method.actionText}
                 >
                   {method.actionIcon ? (
                     <method.actionIcon className="w-4 h-4 text-amber-300" />
                   ) : (
-                    <ArrowUpRight className="w-4 h-4 text-[#8B8DFF]" />
+                    <ArrowUpRight className="w-4 h-4 text-[#F5C542]" />
                   )}
                 </a>
               )}
@@ -111,7 +111,7 @@ export default function ContactMethods() {
       </div>
 
       {/* Direct fast-action card */}
-      <div className="p-4 rounded-xl bg-[#0D1019] border border-white/5 flex items-center justify-between text-xs text-[#9BA3B8]">
+      <div className="p-4 rounded-xl bg-[#121417] border border-white/5 flex items-center justify-between text-xs text-[#A5A5A5]">
         <span>Quick response guaranteed via:</span>
         <div className="flex items-center gap-2">
           <a
@@ -125,7 +125,7 @@ export default function ContactMethods() {
           <span>•</span>
           <a
             href={`mailto:${profileData.email}`}
-            className="text-[#8B8DFF] hover:underline font-medium inline-flex items-center gap-1"
+            className="text-[#F5C542] hover:underline font-medium inline-flex items-center gap-1"
           >
             <Mail className="w-3.5 h-3.5" /> Email
           </a>

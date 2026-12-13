@@ -24,12 +24,12 @@ export default function SectionHeading({
         </div>
       )}
       {title && (
-        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#F3F5FF]">
+        <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#F5F2E9]">
           {title}
         </h2>
       )}
       {subtitle && (
-        <p className="mt-3 text-base sm:text-lg text-[#9BA3B8] leading-relaxed">
+        <p className="mt-3 text-base sm:text-lg text-[#A5A5A5] leading-relaxed">
           {subtitle}
         </p>
       )}

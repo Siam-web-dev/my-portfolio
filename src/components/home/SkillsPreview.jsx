@@ -9,14 +9,14 @@ const coreSkills = [
     category: "Frontend",
     description: "Component architecture, hooks, and reactive UI patterns.",
     icon: Layers,
-    accent: "#69E4F3",
+    accent: "#F5F2E9",
   },
   {
     name: "Next.js",
     category: "Full Stack",
     description: "App Router, Server Components, and optimized routing.",
     icon: Sparkles,
-    accent: "#8B8DFF",
+    accent: "#F5C542",
   },
   {
     name: "JavaScript (ES6+)",
@@ -30,27 +30,27 @@ const coreSkills = [
     category: "Styling",
     description: "Utility systems, responsive grids, and clean design tokens.",
     icon: Palette,
-    accent: "#38BDF8",
+    accent: "#F5C542",
   },
   {
     name: "REST APIs",
     category: "Integration",
     description: "Asynchronous data fetching, payloads, and error boundaries.",
     icon: Globe2,
-    accent: "#A78BFA",
+    accent: "#F5F2E9",
   },
   {
     name: "Git & GitHub",
     category: "Workflow",
     description: "Clean branching, commits, and collaborative workflows.",
     icon: GitBranch,
-    accent: "#F87171",
+    accent: "#F5C542",
   },
 ];
 
 export default function SkillsPreview() {
   return (
-    <section className="py-20 bg-[#080A10] border-t border-white/[0.06] relative">
+    <section className="py-20 bg-[#0B0D0F] border-t border-white/[0.06] relative">
       <Container>
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <SectionHeading
@@ -72,7 +72,7 @@ export default function SkillsPreview() {
             return (
               <div
                 key={skill.name}
-                className="p-5 rounded-2xl bg-[#111521] border border-white/[0.08] hover:border-[#8B8DFF]/40 transition-all duration-200 group flex items-start gap-4"
+                className="p-5 rounded-2xl bg-[#171A1D] border border-white/[0.08] hover:border-[#F5C542]/40 transition-all duration-200 group flex items-start gap-4"
               >
                 <div
                   className="w-11 h-11 rounded-xl bg-white/[0.04] border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform"
@@ -82,14 +82,14 @@ export default function SkillsPreview() {
                 </div>
                 <div className="space-y-1">
                   <div className="flex items-center justify-between">
-                    <h3 className="text-base font-bold text-[#F3F5FF] group-hover:text-white transition-colors">
+                    <h3 className="text-base font-bold text-[#F5F2E9] group-hover:text-white transition-colors">
                       {skill.name}
                     </h3>
-                    <span className="text-[10px] font-mono uppercase tracking-wider text-[#9BA3B8] px-2 py-0.5 rounded bg-white/[0.04]">
+                    <span className="text-[10px] font-mono uppercase tracking-wider text-[#A5A5A5] px-2 py-0.5 rounded bg-white/[0.04]">
                       {skill.category}
                     </span>
                   </div>
-                  <p className="text-xs text-[#9BA3B8] leading-relaxed">
+                  <p className="text-xs text-[#A5A5A5] leading-relaxed">
                     {skill.description}
                   </p>
                 </div>

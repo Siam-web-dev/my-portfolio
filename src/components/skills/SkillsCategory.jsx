@@ -5,12 +5,12 @@ export default function SkillsCategory({ category }) {
     <div className="space-y-6">
       <div className="pb-4 border-b border-white/[0.08]">
         <div className="flex items-center gap-3">
-          <span className="w-2.5 h-2.5 rounded-full bg-[#8B8DFF]" />
-          <h2 className="text-xl sm:text-2xl font-bold text-[#F3F5FF]">
+          <span className="w-2.5 h-2.5 rounded-full bg-[#F5C542]" />
+          <h2 className="text-xl sm:text-2xl font-bold text-[#F5F2E9]">
             {category.title}
           </h2>
         </div>
-        <p className="mt-2 text-sm text-[#9BA3B8] max-w-2xl">
+        <p className="mt-2 text-sm text-[#A5A5A5] max-w-2xl">
           {category.description}
         </p>
       </div>

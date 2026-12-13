@@ -7,14 +7,14 @@ export default function LearningSection() {
       {/* Currently Learning Section */}
       <div>
         <div className="pb-4 border-b border-white/[0.08] mb-8">
-          <div className="flex items-center gap-2 text-sm font-semibold text-[#69E4F3]">
+          <div className="flex items-center gap-2 text-sm font-semibold text-[#F5F2E9]">
             <BookOpen className="w-4 h-4" />
             <span>Active Exploration</span>
           </div>
-          <h2 className="text-2xl font-bold text-[#F3F5FF] mt-2">
+          <h2 className="text-2xl font-bold text-[#F5F2E9] mt-2">
             Currently Learning & Expanding
           </h2>
-          <p className="mt-2 text-sm text-[#9BA3B8] max-w-2xl">
+          <p className="mt-2 text-sm text-[#A5A5A5] max-w-2xl">
             Technologies and concepts I am currently dedicating time to in order to become a
             versatile full-stack engineer.
           </p>
@@ -24,7 +24,7 @@ export default function LearningSection() {
           {skillsData.currentlyLearning.map((item, idx) => (
             <div
               key={idx}
-              className="p-6 rounded-2xl bg-[#0D1019] border border-purple-500/20 hover:border-purple-500/40 transition-colors"
+              className="p-6 rounded-2xl bg-[#121417] border border-purple-500/20 hover:border-purple-500/40 transition-colors"
             >
               <div className="flex items-center justify-between mb-3">
                 <div className="w-8 h-8 rounded-lg bg-purple-500/10 text-purple-300 flex items-center justify-center">
@@ -34,10 +34,10 @@ export default function LearningSection() {
                   {item.progress}
                 </span>
               </div>
-              <h3 className="text-base font-bold text-[#F3F5FF] mb-2">
+              <h3 className="text-base font-bold text-[#F5F2E9] mb-2">
                 {item.title}
               </h3>
-              <p className="text-sm text-[#9BA3B8] leading-relaxed">
+              <p className="text-sm text-[#A5A5A5] leading-relaxed">
                 {item.description}
               </p>
             </div>
@@ -46,23 +46,23 @@ export default function LearningSection() {
       </div>
 
       {/* Learning Philosophy / Approach */}
-      <div className="p-8 sm:p-10 rounded-2xl bg-[#111521] border border-white/[0.08]">
-        <div className="flex items-center gap-2 text-sm font-semibold text-[#8B8DFF] mb-2">
+      <div className="p-8 sm:p-10 rounded-2xl bg-[#171A1D] border border-white/[0.08]">
+        <div className="flex items-center gap-2 text-sm font-semibold text-[#F5C542] mb-2">
           <Lightbulb className="w-4 h-4" />
           <span>Principles</span>
         </div>
-        <h2 className="text-2xl font-bold text-[#F3F5FF] mb-6">
+        <h2 className="text-2xl font-bold text-[#F5F2E9] mb-6">
           My Learning Approach & Technical Philosophy
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {skillsData.learningApproach.map((item, idx) => (
             <div key={idx} className="space-y-2">
-              <h3 className="text-base font-bold text-[#F3F5FF] flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#8B8DFF]" />
+              <h3 className="text-base font-bold text-[#F5F2E9] flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#F5C542]" />
                 <span>{item.title}</span>
               </h3>
-              <p className="text-sm text-[#9BA3B8] leading-relaxed">
+              <p className="text-sm text-[#A5A5A5] leading-relaxed">
                 {item.description}
               </p>
             </div>

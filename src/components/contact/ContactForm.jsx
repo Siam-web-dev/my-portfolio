@@ -65,11 +65,11 @@ export default function ContactForm() {
   )}`;
 
   return (
-    <div className="p-6 sm:p-8 rounded-2xl bg-[#111521] border border-white/[0.08] shadow-lg">
-      <h3 className="text-xl font-bold text-[#F3F5FF] mb-2">
+    <div className="p-6 sm:p-8 rounded-2xl bg-[#171A1D] border border-white/[0.08] shadow-lg">
+      <h3 className="text-xl font-bold text-[#F5F2E9] mb-2">
         Send a Message
       </h3>
-      <p className="text-xs sm:text-sm text-[#9BA3B8] mb-6">
+      <p className="text-xs sm:text-sm text-[#A5A5A5] mb-6">
         Fill out the form below. Client-side validation is active.
       </p>
 
@@ -119,7 +119,7 @@ export default function ContactForm() {
             <div>
               <label
                 htmlFor="name"
-                className="block text-xs font-semibold uppercase tracking-wider text-[#9BA3B8] mb-1.5"
+                className="block text-xs font-semibold uppercase tracking-wider text-[#A5A5A5] mb-1.5"
               >
                 Your Name <span className="text-red-400">*</span>
               </label>
@@ -130,7 +130,7 @@ export default function ContactForm() {
                 value={formData.name}
                 onChange={handleChange}
                 placeholder="e.g. Alex Chen"
-                className={`w-full px-4 py-2.5 rounded-xl bg-[#080A10] border text-sm text-[#F3F5FF] placeholder-[#9BA3B8]/40 focus:outline-none focus:ring-2 focus:ring-[#8B8DFF] transition-all ${
+                className={`w-full px-4 py-2.5 rounded-xl bg-[#0B0D0F] border text-sm text-[#F5F2E9] placeholder-[#A5A5A5]/40 focus:outline-none focus:ring-2 focus:ring-[#F5C542] transition-all ${
                   errors.name ? "border-red-500/60" : "border-white/10"
                 }`}
                 aria-invalid={Boolean(errors.name)}
@@ -148,7 +148,7 @@ export default function ContactForm() {
             <div>
               <label
                 htmlFor="email"
-                className="block text-xs font-semibold uppercase tracking-wider text-[#9BA3B8] mb-1.5"
+                className="block text-xs font-semibold uppercase tracking-wider text-[#A5A5A5] mb-1.5"
               >
                 Your Email <span className="text-red-400">*</span>
               </label>
@@ -159,7 +159,7 @@ export default function ContactForm() {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="alex@example.com"
-                className={`w-full px-4 py-2.5 rounded-xl bg-[#080A10] border text-sm text-[#F3F5FF] placeholder-[#9BA3B8]/40 focus:outline-none focus:ring-2 focus:ring-[#8B8DFF] transition-all ${
+                className={`w-full px-4 py-2.5 rounded-xl bg-[#0B0D0F] border text-sm text-[#F5F2E9] placeholder-[#A5A5A5]/40 focus:outline-none focus:ring-2 focus:ring-[#F5C542] transition-all ${
                   errors.email ? "border-red-500/60" : "border-white/10"
                 }`}
                 aria-invalid={Boolean(errors.email)}
@@ -178,7 +178,7 @@ export default function ContactForm() {
           <div>
             <label
               htmlFor="subject"
-              className="block text-xs font-semibold uppercase tracking-wider text-[#9BA3B8] mb-1.5"
+              className="block text-xs font-semibold uppercase tracking-wider text-[#A5A5A5] mb-1.5"
             >
               Subject <span className="text-red-400">*</span>
             </label>
@@ -189,7 +189,7 @@ export default function ContactForm() {
               value={formData.subject}
               onChange={handleChange}
               placeholder="Project Collaboration / Frontend Role"
-              className={`w-full px-4 py-2.5 rounded-xl bg-[#080A10] border text-sm text-[#F3F5FF] placeholder-[#9BA3B8]/40 focus:outline-none focus:ring-2 focus:ring-[#8B8DFF] transition-all ${
+              className={`w-full px-4 py-2.5 rounded-xl bg-[#0B0D0F] border text-sm text-[#F5F2E9] placeholder-[#A5A5A5]/40 focus:outline-none focus:ring-2 focus:ring-[#F5C542] transition-all ${
                 errors.subject ? "border-red-500/60" : "border-white/10"
               }`}
               aria-invalid={Boolean(errors.subject)}
@@ -207,7 +207,7 @@ export default function ContactForm() {
           <div>
             <label
               htmlFor="message"
-              className="block text-xs font-semibold uppercase tracking-wider text-[#9BA3B8] mb-1.5"
+              className="block text-xs font-semibold uppercase tracking-wider text-[#A5A5A5] mb-1.5"
             >
               Message <span className="text-red-400">*</span>
             </label>
@@ -218,7 +218,7 @@ export default function ContactForm() {
               value={formData.message}
               onChange={handleChange}
               placeholder="Tell me about your project, timeline, or engineering opportunity..."
-              className={`w-full px-4 py-2.5 rounded-xl bg-[#080A10] border text-sm text-[#F3F5FF] placeholder-[#9BA3B8]/40 focus:outline-none focus:ring-2 focus:ring-[#8B8DFF] transition-all resize-none ${
+              className={`w-full px-4 py-2.5 rounded-xl bg-[#0B0D0F] border text-sm text-[#F5F2E9] placeholder-[#A5A5A5]/40 focus:outline-none focus:ring-2 focus:ring-[#F5C542] transition-all resize-none ${
                 errors.message ? "border-red-500/60" : "border-white/10"
               }`}
               aria-invalid={Boolean(errors.message)}

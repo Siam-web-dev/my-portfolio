@@ -26,7 +26,7 @@ const pillars = [
 
 export default function AboutPreview() {
   return (
-    <section className="py-20 bg-[#0D1019] border-t border-white/[0.06] relative">
+    <section className="py-20 bg-[#121417] border-t border-white/[0.06] relative">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left: About Summary */}
@@ -37,7 +37,7 @@ export default function AboutPreview() {
               subtitle="I approach web development as both an engineering discipline and a craft."
               className="mb-6"
             />
-            <p className="text-base text-[#9BA3B8] leading-relaxed">
+            <p className="text-base text-[#A5A5A5] leading-relaxed">
               With a formal background in Computer Science and Technology, I bridge theoretical
               principles with modern web engineering. Whether it&apos;s architecting workout planners
               like Fit Log or crafting responsive e-commerce storefronts like Fresh Mart, I prioritize
@@ -57,16 +57,16 @@ export default function AboutPreview() {
               return (
                 <div
                   key={idx}
-                  className="p-5 rounded-2xl bg-[#111521] border border-white/[0.08] flex items-start gap-4 hover:border-[#8B8DFF]/30 transition-colors"
+                  className="p-5 rounded-2xl bg-[#171A1D] border border-white/[0.08] flex items-start gap-4 hover:border-[#F5C542]/30 transition-colors"
                 >
-                  <div className="p-3 rounded-xl bg-[#8B8DFF]/10 text-[#8B8DFF] flex-shrink-0">
+                  <div className="p-3 rounded-xl bg-[#F5C542]/10 text-[#F5C542] flex-shrink-0">
                     <Icon className="w-5 h-5" />
                   </div>
                   <div className="space-y-1">
-                    <h3 className="text-base font-bold text-[#F3F5FF]">
+                    <h3 className="text-base font-bold text-[#F5F2E9]">
                       {item.title}
                     </h3>
-                    <p className="text-sm text-[#9BA3B8] leading-relaxed">
+                    <p className="text-sm text-[#A5A5A5] leading-relaxed">
                       {item.description}
                     </p>
                   </div>

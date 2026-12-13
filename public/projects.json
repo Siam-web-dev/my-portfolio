@@ -1,6 +1,78 @@
 [
   {
     "id": "1",
+    "slug": "pizzahub",
+    "title": "PizzaHub",
+    "shortDescription": "A full-stack pizza ordering and delivery platform with product & order management, role-based access (Customer, Vendor, Admin), and vendor subscriptions.",
+    "description": "PizzaHub is a full-stack pizza ordering and delivery web application backed by an Express.js and MongoDB server. It supports full CRUD operations, role-based access control across Customer, Vendor, and Admin dashboards, and subscription plans for vendors.",
+    "category": "Full-Stack Web App",
+    "technologies": [
+      "Next.js",
+      "React",
+      "Express.js",
+      "Node.js",
+      "MongoDB",
+      "Tailwind CSS"
+    ],
+    "liveUrl": "https://pizzahub-two-fawn.vercel.app/",
+    "githubUrl": "https://github.com/Siam-web-dev/pizzahub",
+    "image": "/images/projects/pizzahub.png",
+    "featured": true,
+    "status": "Live",
+    "highlights": [
+      "Role-based access control (Customer, Vendor, Admin)",
+      "Vendor subscription system & management",
+      "Full CRUD operations connected to Express.js & MongoDB backend"
+    ],
+    "challenges": [
+      "Designing clean role-based authorization boundaries for Customer, Vendor, and Admin workflows",
+      "Integrating vendor subscription state with product listing and order management APIs",
+      "Maintaining responsive, intuitive dashboards across all user roles"
+    ],
+    "learnings": [
+      "Architecting full-stack REST APIs with Express.js and MongoDB",
+      "Implementing Role-Based Access Control (RBAC) across frontend routes and backend endpoints",
+      "Managing end-to-end CRUD workflows and subscription logic in a production Next.js app"
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "social-development-platform",
+    "title": "Social Development Platform",
+    "shortDescription": "A full-stack community event management system for creating, discovering, joining, and managing social development and volunteer events.",
+    "description": "Social Development Platform is a full-stack community web application powered by a dedicated Express.js backend server, MongoDB, and JWT authentication. Users can create events, join volunteer activities, track joined events, and perform full CRUD operations through protected API routes.",
+    "category": "Full-Stack Web App",
+    "technologies": [
+      "Next.js",
+      "React",
+      "Express.js",
+      "Node.js",
+      "MongoDB",
+      "JWT"
+    ],
+    "liveUrl": "https://social-dev-platform-client.vercel.app/",
+    "githubUrl": "https://github.com/Siam-web-dev/social-dev-platform-server",
+    "image": "/images/projects/social-dev-platform.png",
+    "featured": true,
+    "status": "Live",
+    "highlights": [
+      "Full CRUD operations for community & volunteer events",
+      "Dedicated Express.js REST API server with JWT-protected routes",
+      "Create events, join activities, and track personal event participation"
+    ],
+    "challenges": [
+      "Securing backend CRUD endpoints with JWT authentication and authorization checks",
+      "Synchronizing client-side event participation state with MongoDB updates",
+      "Structuring clean separation between the Next.js client and Express.js server"
+    ],
+    "learnings": [
+      "Building protected REST APIs using Express.js, Node.js, and JSON Web Tokens (JWT)",
+      "Modeling relational event and participant data in MongoDB",
+      "Connecting decoupled frontend and backend deployments seamlessly"
+    ]
+  },
+  {
+    "id": "3",
     "slug": "fit-log",
     "title": "Fit Log",
     "shortDescription": "A workout and fitness web application designed to help users explore workouts and organize their fitness routine.",
@@ -34,7 +106,7 @@
     ]
   },
   {
-    "id": "2",
+    "id": "4",
     "slug": "fresh-mart",
     "title": "Fresh Mart",
     "shortDescription": "A fresh grocery shopping website focused on presenting products through a clean shopping interface.",
@@ -48,7 +120,7 @@
     "liveUrl": "https://siam-web-dev.github.io/fresh_mart/",
     "githubUrl": "https://github.com/siam-web-dev/fresh_mart",
     "image": "/images/projects/fresh-mart.png",
-    "featured": true,
+    "featured": false,
     "status": "Live",
     "highlights": [
       "Grocery shopping interface",
@@ -67,7 +139,7 @@
     ]
   },
   {
-    "id": "3",
+    "id": "5",
     "slug": "devstack",
     "title": "DevStack",
     "shortDescription": "A developer-focused web project showcasing technology-related content in a structured interface.",
@@ -81,7 +153,7 @@
     "liveUrl": "https://dev-stack-ashy-one.vercel.app/",
     "githubUrl": "",
     "image": "/images/projects/devstack.png",
-    "featured": true,
+    "featured": false,
     "status": "Live",
     "highlights": [
       "Technology-focused interface",

@@ -72,21 +72,33 @@ export const skillsData = {
     },
     {
       id: "backend",
-      title: "Backend & Database (In Progress)",
+      title: "Backend & Database",
       description:
-        "Actively expanding full-stack capabilities to understand server-side architectures, API design, and databases.",
+        "Building RESTful backend servers, CRUD APIs, role-based access control, and database-backed web applications.",
       skills: [
         {
+          name: "Express.js",
+          description: "Building REST APIs, routing, middleware, and protected backend endpoints.",
+          status: "Familiar",
+          badge: "Backend Framework",
+        },
+        {
           name: "Node.js",
-          description: "Server-side JavaScript runtime, event loop fundamentals, and npm ecosystem.",
-          status: "Learning",
+          description: "Server-side JavaScript runtime, async I/O, and npm ecosystem.",
+          status: "Familiar",
           badge: "Runtime",
         },
         {
           name: "MongoDB",
-          description: "NoSQL document storage, schemas, collections, and basic CRUD operations.",
-          status: "Learning",
+          description: "NoSQL document storage, schemas, collections, and full CRUD operations.",
+          status: "Familiar",
           badge: "Database",
+        },
+        {
+          name: "JWT & RBAC",
+          description: "Protected API routes, JSON Web Token authentication, and role-based access control.",
+          status: "Familiar",
+          badge: "Security",
         },
       ],
     },

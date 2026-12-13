@@ -4,7 +4,7 @@ export const profileData = {
   role: "Junior Frontend Developer",
   headline: "I build things for the web.",
   subheadline:
-    "Computer Science & Technology diploma student building responsive, user-friendly web applications with React, Next.js, TypeScript, and Tailwind CSS. Aspiring MERN stack developer eager to contribute to real-world projects.",
+    "Computer Science & Technology diploma graduate building responsive, user-friendly web applications with React, Next.js, TypeScript, and Tailwind CSS. Seeking a Junior Frontend or React/Next.js Developer role to contribute to real-world products and continue developing full-stack skills.",
   availability: "Available for new opportunities",
   
   // Real contact & communication details
@@ -14,7 +14,7 @@ export const profileData = {
   phoneTel: "+8801761991079",
   whatsapp: "01761991079",
   whatsappUrl: "https://wa.me/8801761991079",
-  location: "Feni, Bangladesh",
+  location: "Dhaka, Bangladesh",
   education: "Diploma in Engineering — Computer Science & Technology",
   institute: "Feni Government Computer Institute",
   
@@ -29,7 +29,7 @@ export const profileData = {
   
   // Profile stats & highlights
   stats: [
-    { label: "Core Projects", value: "3+" },
+    { label: "Core Projects", value: "5+" },
     { label: "Primary Focus", value: "React & Next.js" },
     { label: "Design System", value: "Tailwind CSS" },
     { label: "Status", value: "Open for Hire" },

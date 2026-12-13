@@ -21,10 +21,10 @@ export default function ProjectsPage() {
         {/* Page Hero */}
         <div className="max-w-3xl mb-12">
           <SectionLabel>Portfolio</SectionLabel>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#F3F5FF] mt-4 mb-4">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#F5F2E9] mt-4 mb-4">
             Projects & Work
           </h1>
-          <p className="text-base sm:text-lg text-[#9BA3B8] leading-relaxed">
+          <p className="text-base sm:text-lg text-[#A5A5A5] leading-relaxed">
             A curated collection of web applications, interfaces, and front-end tools.
             Each project reflects my focus on clean component structure, responsive design,
             and practical problem solving.

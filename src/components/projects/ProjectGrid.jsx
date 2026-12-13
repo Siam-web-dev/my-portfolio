@@ -37,8 +37,8 @@ export default function ProjectGrid({ projects }) {
       </div>
 
       {filteredProjects.length === 0 && (
-        <div className="text-center py-16 px-4 rounded-2xl bg-[#111521] border border-white/[0.08]">
-          <p className="text-[#9BA3B8]">No projects found in this category.</p>
+        <div className="text-center py-16 px-4 rounded-2xl bg-[#171A1D] border border-white/[0.08]">
+          <p className="text-[#A5A5A5]">No projects found in this category.</p>
         </div>
       )}
     </div>

@@ -7,28 +7,28 @@ export default function ProjectOverview({ project }) {
         {/* Left column: Overview & Problem */}
         <div className="lg:col-span-7 space-y-8">
           <div>
-            <div className="flex items-center gap-2 text-sm font-semibold text-[#8B8DFF] mb-2">
+            <div className="flex items-center gap-2 text-sm font-semibold text-[#F5C542] mb-2">
               <Info className="w-4 h-4" />
               <span>Project Overview</span>
             </div>
-            <h3 className="text-xl sm:text-2xl font-bold text-[#F3F5FF] mb-4">
+            <h3 className="text-xl sm:text-2xl font-bold text-[#F5F2E9] mb-4">
               Context & Background
             </h3>
-            <p className="text-base text-[#9BA3B8] leading-relaxed">
+            <p className="text-base text-[#A5A5A5] leading-relaxed">
               {project.description}
             </p>
           </div>
 
           {project.purpose && (
-            <div className="p-6 rounded-2xl bg-[#111521] border border-white/[0.08]">
-              <div className="flex items-center gap-2 text-sm font-semibold text-[#69E4F3] mb-2">
+            <div className="p-6 rounded-2xl bg-[#171A1D] border border-white/[0.08]">
+              <div className="flex items-center gap-2 text-sm font-semibold text-[#F5F2E9] mb-2">
                 <Target className="w-4 h-4" />
                 <span>Problem & Purpose</span>
               </div>
-              <h4 className="text-lg font-bold text-[#F3F5FF] mb-2">
+              <h4 className="text-lg font-bold text-[#F5F2E9] mb-2">
                 Why this project was built
               </h4>
-              <p className="text-sm text-[#9BA3B8] leading-relaxed">
+              <p className="text-sm text-[#A5A5A5] leading-relaxed">
                 {project.purpose}
               </p>
             </div>
@@ -37,17 +37,17 @@ export default function ProjectOverview({ project }) {
 
         {/* Right column: Highlights list */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="p-6 rounded-2xl bg-[#0D1019] border border-white/[0.08]">
-            <h3 className="text-base font-bold text-[#F3F5FF] mb-4">
+          <div className="p-6 rounded-2xl bg-[#121417] border border-white/[0.08]">
+            <h3 className="text-base font-bold text-[#F5F2E9] mb-4">
               Core Highlights
             </h3>
             <ul className="space-y-3.5">
               {project.highlights?.map((highlight, index) => (
                 <li
                   key={index}
-                  className="flex items-start gap-3 text-sm text-[#9BA3B8]"
+                  className="flex items-start gap-3 text-sm text-[#A5A5A5]"
                 >
-                  <CheckCircle2 className="w-4 h-4 text-[#8B8DFF] flex-shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-4 h-4 text-[#F5C542] flex-shrink-0 mt-0.5" />
                   <span>{highlight}</span>
                 </li>
               ))}
@@ -55,18 +55,18 @@ export default function ProjectOverview({ project }) {
           </div>
 
           {/* Quick metadata summary */}
-          <div className="p-6 rounded-2xl bg-[#111521] border border-white/[0.08] space-y-3 text-xs">
+          <div className="p-6 rounded-2xl bg-[#171A1D] border border-white/[0.08] space-y-3 text-xs">
             <div className="flex items-center justify-between pb-2 border-b border-white/[0.06]">
-              <span className="text-[#9BA3B8]">Category</span>
-              <span className="text-[#F3F5FF] font-medium">{project.category}</span>
+              <span className="text-[#A5A5A5]">Category</span>
+              <span className="text-[#F5F2E9] font-medium">{project.category}</span>
             </div>
             <div className="flex items-center justify-between pb-2 border-b border-white/[0.06]">
-              <span className="text-[#9BA3B8]">Status</span>
+              <span className="text-[#A5A5A5]">Status</span>
               <span className="text-emerald-400 font-medium">{project.status || "Active"}</span>
             </div>
             <div className="flex items-center justify-between">
-              <span className="text-[#9BA3B8]">Primary Stack</span>
-              <span className="text-[#8B8DFF] font-medium">
+              <span className="text-[#A5A5A5]">Primary Stack</span>
+              <span className="text-[#F5C542] font-medium">
                 {project.technologies?.slice(0, 2).join(", ")}
               </span>
             </div>

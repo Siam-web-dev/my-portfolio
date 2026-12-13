@@ -17,10 +17,10 @@ export default function ProjectFilters({
             <button
               key={cat}
               onClick={() => onSelectCategory(cat)}
-              className={`px-4 py-2 rounded-xl text-xs font-semibold tracking-wide transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8B8DFF] ${
+              className={`px-4 py-2 rounded-xl text-xs font-semibold tracking-wide transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C542] ${
                 isActive
-                  ? "bg-[#8B8DFF] text-[#080A10] shadow-[0_0_16px_rgba(139,141,255,0.4)]"
-                  : "bg-[#111521] text-[#9BA3B8] border border-white/[0.08] hover:text-[#F3F5FF] hover:border-white/20"
+                  ? "bg-[#F5C542] text-[#0B0D0F] shadow-[0_0_16px_rgba(245,197,66,0.4)]"
+                  : "bg-[#171A1D] text-[#A5A5A5] border border-white/[0.08] hover:text-[#F5F2E9] hover:border-white/20"
               }`}
             >
               {cat}
@@ -30,10 +30,10 @@ export default function ProjectFilters({
       </div>
 
       {/* Counter metadata */}
-      <div className="text-xs text-[#9BA3B8] font-mono">
+      <div className="text-xs text-[#A5A5A5] font-mono">
         Showing{" "}
-        <span className="text-[#F3F5FF] font-semibold">{filteredCount}</span> of{" "}
-        <span className="text-[#F3F5FF] font-semibold">{totalCount}</span> projects
+        <span className="text-[#F5F2E9] font-semibold">{filteredCount}</span> of{" "}
+        <span className="text-[#F5F2E9] font-semibold">{totalCount}</span> projects
       </div>
     </div>
   );

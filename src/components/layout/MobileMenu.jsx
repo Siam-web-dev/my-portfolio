@@ -11,7 +11,7 @@ export default function MobileMenu({ isOpen, onClose, navLinks, currentPath }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 lg:hidden flex flex-col bg-[#080A10]/95 backdrop-blur-xl border-b border-white/10 animate-in fade-in duration-200"
+      className="fixed inset-0 z-50 lg:hidden flex flex-col bg-[#0B0D0F]/95 backdrop-blur-xl border-b border-white/10 animate-in fade-in duration-200"
       role="dialog"
       aria-modal="true"
       aria-label="Mobile Navigation Menu"
@@ -21,18 +21,18 @@ export default function MobileMenu({ isOpen, onClose, navLinks, currentPath }) {
         <Link
           href="/"
           onClick={onClose}
-          className="text-lg font-bold tracking-tight text-[#F3F5FF] flex items-center gap-2"
+          className="text-lg font-bold tracking-tight text-[#F5F2E9] flex items-center gap-2"
         >
-          <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#8B8DFF] to-[#69E4F3] text-[#080A10] flex items-center justify-center font-black text-sm">
+          <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#F5C542] to-[#F5F2E9] text-[#0B0D0F] flex items-center justify-center font-black text-sm">
             KS
           </span>
           <span>
-            kamruzzaman<span className="text-[#8B8DFF]">.dev</span>
+            kamruzzaman<span className="text-[#F5C542]">.dev</span>
           </span>
         </Link>
         <button
           onClick={onClose}
-          className="p-2 rounded-xl text-[#9BA3B8] hover:text-white hover:bg-white/5 focus:outline-none focus:ring-2 focus:ring-[#8B8DFF]"
+          className="p-2 rounded-xl text-[#A5A5A5] hover:text-white hover:bg-white/5 focus:outline-none focus:ring-2 focus:ring-[#F5C542]"
           aria-label="Close menu"
         >
           <X className="w-6 h-6" />
@@ -54,14 +54,14 @@ export default function MobileMenu({ isOpen, onClose, navLinks, currentPath }) {
               onClick={onClose}
               className={`flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-medium transition-all ${
                 isActive
-                  ? "bg-[#8B8DFF]/15 text-[#8B8DFF] border border-[#8B8DFF]/30"
-                  : "text-[#9BA3B8] hover:text-[#F3F5FF] hover:bg-white/5"
+                  ? "bg-[#F5C542]/15 text-[#F5C542] border border-[#F5C542]/30"
+                  : "text-[#A5A5A5] hover:text-[#F5F2E9] hover:bg-white/5"
               }`}
             >
               <span>{link.label}</span>
               <ArrowRight
                 className={`w-4 h-4 transition-transform ${
-                  isActive ? "text-[#8B8DFF] translate-x-1" : "text-white/20"
+                  isActive ? "text-[#F5C542] translate-x-1" : "text-white/20"
                 }`}
               />
             </Link>
@@ -76,7 +76,7 @@ export default function MobileMenu({ isOpen, onClose, navLinks, currentPath }) {
             size="lg"
             icon={Download}
             iconPosition="left"
-            className="w-full justify-center border-white/10 hover:border-[#8B8DFF]/40 text-sm"
+            className="w-full justify-center border-white/10 hover:border-[#F5C542]/40 text-sm"
             onClick={onClose}
           >
             Download Resume
@@ -94,7 +94,7 @@ export default function MobileMenu({ isOpen, onClose, navLinks, currentPath }) {
       </nav>
 
       {/* Social links in mobile menu footer */}
-      <div className="px-6 py-6 border-t border-white/10 flex items-center justify-between text-sm text-[#9BA3B8]">
+      <div className="px-6 py-6 border-t border-white/10 flex items-center justify-between text-sm text-[#A5A5A5]">
         <span>Connect:</span>
         <div className="flex items-center gap-3">
           {profileData.github && (

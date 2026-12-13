@@ -14,17 +14,17 @@ export default function Button({
   ...props
 }) {
   const baseStyles =
-    "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8B8DFF] focus-visible:ring-offset-2 focus-visible:ring-offset-[#080A10] disabled:opacity-50 disabled:pointer-events-none active:scale-[0.98]";
+    "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C542] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B0D0F] disabled:opacity-50 disabled:pointer-events-none active:scale-[0.98]";
 
   const variants = {
     primary:
-      "bg-gradient-to-r from-[#8B8DFF] to-[#69E4F3] text-[#080A10] font-semibold hover:shadow-[0_0_24px_rgba(139,141,255,0.35)] hover:brightness-110",
+      "bg-gradient-to-r from-[#F5C542] to-[#F5F2E9] text-[#0B0D0F] font-semibold hover:shadow-[0_0_24px_rgba(245,197,66,0.35)] hover:brightness-110",
     secondary:
-      "bg-[#111521] text-[#F3F5FF] border border-white/10 hover:border-[#8B8DFF]/40 hover:bg-[#161C2C] hover:text-white shadow-sm",
+      "bg-[#171A1D] text-[#F5F2E9] border border-white/10 hover:border-[#F5C542]/40 hover:bg-[#1E2226] hover:text-white shadow-sm",
     outline:
-      "bg-transparent text-[#F3F5FF] border border-white/15 hover:border-[#8B8DFF] hover:bg-[#8B8DFF]/10",
+      "bg-transparent text-[#F5F2E9] border border-white/15 hover:border-[#F5C542] hover:bg-[#F5C542]/10",
     ghost:
-      "bg-transparent text-[#9BA3B8] hover:text-[#F3F5FF] hover:bg-white/5",
+      "bg-transparent text-[#A5A5A5] hover:text-[#F5F2E9] hover:bg-white/5",
   };
 
   const sizes = {

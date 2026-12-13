@@ -34,7 +34,7 @@ export default function Navbar() {
     <header
       className={`sticky top-0 z-40 w-full transition-all duration-300 ${
         isScrolled
-          ? "bg-[#080A10]/85 backdrop-blur-md border-b border-white/[0.08] shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
+          ? "bg-[#0B0D0F]/85 backdrop-blur-md border-b border-white/[0.08] shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
           : "bg-transparent border-b border-transparent"
       }`}
     >
@@ -43,19 +43,19 @@ export default function Navbar() {
           {/* Logo */}
           <Link
             href="/"
-            className="group flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#F3F5FF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8B8DFF] rounded-lg"
+            className="group flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#F5F2E9] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C542] rounded-lg"
           >
-            <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#8B8DFF] to-[#69E4F3] text-[#080A10] flex items-center justify-center font-black text-sm shadow-[0_0_12px_rgba(139,141,255,0.4)] group-hover:scale-105 transition-transform">
+            <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#F5C542] to-[#F5F2E9] text-[#0B0D0F] flex items-center justify-center font-black text-sm shadow-[0_0_12px_rgba(245,197,66,0.4)] group-hover:scale-105 transition-transform">
               KS
             </span>
             <span className="group-hover:text-white transition-colors">
-              kamruzzaman<span className="text-[#8B8DFF]">.dev</span>
+              kamruzzaman<span className="text-[#F5C542]">.dev</span>
             </span>
           </Link>
 
           {/* Desktop Navigation */}
           <nav
-            className="hidden md:flex items-center gap-1 p-1.5 rounded-full bg-[#111521]/80 border border-white/[0.08] shadow-inner backdrop-blur-md"
+            className="hidden md:flex items-center gap-1 p-1.5 rounded-full bg-[#171A1D]/80 border border-white/[0.08] shadow-inner backdrop-blur-md"
             aria-label="Main Navigation"
           >
             {navLinks.map((link) => {
@@ -70,8 +70,8 @@ export default function Navbar() {
                   href={link.href}
                   className={`px-4 py-1.5 text-sm font-medium rounded-full transition-all duration-200 relative ${
                     isActive
-                      ? "text-[#F3F5FF] bg-gradient-to-r from-[#8B8DFF]/20 to-[#69E4F3]/20 border border-[#8B8DFF]/40 shadow-sm"
-                      : "text-[#9BA3B8] hover:text-[#F3F5FF] hover:bg-white/[0.04]"
+                      ? "text-[#F5F2E9] bg-gradient-to-r from-[#F5C542]/20 to-[#F5F2E9]/20 border border-[#F5C542]/40 shadow-sm"
+                      : "text-[#A5A5A5] hover:text-[#F5F2E9] hover:bg-white/[0.04]"
                   }`}
                 >
                   {link.label}
@@ -91,7 +91,7 @@ export default function Navbar() {
               variant="outline"
               size="sm"
               icon={Download}
-              className="border-white/10 hover:border-[#8B8DFF]/40 text-xs"
+              className="border-white/10 hover:border-[#F5C542]/40 text-xs"
             >
               Resume
             </Button>
@@ -100,7 +100,7 @@ export default function Navbar() {
               variant="secondary"
               size="sm"
               icon={Sparkles}
-              className="border-white/10 hover:border-[#8B8DFF]/50 text-xs"
+              className="border-white/10 hover:border-[#F5C542]/50 text-xs"
             >
               Let&apos;s Talk
             </Button>
@@ -110,7 +110,7 @@ export default function Navbar() {
           <div className="flex items-center md:hidden">
             <button
               onClick={() => setMobileMenuOpen(true)}
-              className="p-2.5 rounded-xl text-[#9BA3B8] hover:text-white hover:bg-white/5 border border-white/10 focus:outline-none focus:ring-2 focus:ring-[#8B8DFF]"
+              className="p-2.5 rounded-xl text-[#A5A5A5] hover:text-white hover:bg-white/5 border border-white/10 focus:outline-none focus:ring-2 focus:ring-[#F5C542]"
               aria-label="Open mobile menu"
             >
               <Menu className="w-5 h-5" />

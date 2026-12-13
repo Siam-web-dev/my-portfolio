@@ -5,11 +5,11 @@ export default function SectionLabel({ children, className = "" }) {
     <span
       className={cn(
         "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium tracking-wide uppercase",
-        "border border-[#8B8DFF]/25 bg-[#8B8DFF]/10 text-[#8B8DFF]",
+        "border border-[#F5C542]/25 bg-[#F5C542]/10 text-[#F5C542]",
         className
       )}
     >
-      <span className="w-1.5 h-1.5 rounded-full bg-[#69E4F3] animate-pulse" />
+      <span className="w-1.5 h-1.5 rounded-full bg-[#F5F2E9] animate-pulse" />
       {children}
     </span>
   );

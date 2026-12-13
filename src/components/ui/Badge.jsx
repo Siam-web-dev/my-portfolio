@@ -8,11 +8,11 @@ export default function Badge({
 }) {
   const variants = {
     default:
-      "bg-white/[0.05] text-[#9BA3B8] border border-white/10 hover:border-white/20",
+      "bg-white/[0.05] text-[#A5A5A5] border border-white/10 hover:border-white/20",
     primary:
-      "bg-[#8B8DFF]/10 text-[#8B8DFF] border border-[#8B8DFF]/25",
+      "bg-[#F5C542]/10 text-[#F5C542] border border-[#F5C542]/25",
     cyan:
-      "bg-[#69E4F3]/10 text-[#69E4F3] border border-[#69E4F3]/25",
+      "bg-[#F5F2E9]/10 text-[#F5F2E9] border border-[#F5F2E9]/25",
     success:
       "bg-emerald-500/10 text-emerald-400 border border-emerald-500/20",
     warning:

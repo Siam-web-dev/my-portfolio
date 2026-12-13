@@ -10,46 +10,46 @@ export default function HeroSection() {
     <section className="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden bg-grid-pattern">
       {/* Background ambient lighting */}
       <div className="absolute inset-0 radial-glow-top pointer-events-none -z-10" />
-      <div className="absolute top-1/4 -right-24 w-96 h-96 bg-[#69E4F3]/10 rounded-full blur-3xl pointer-events-none -z-10" />
-      <div className="absolute bottom-10 left-10 w-80 h-80 bg-[#8B8DFF]/10 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute top-1/4 -right-24 w-96 h-96 bg-[#F5F2E9]/10 rounded-full blur-3xl pointer-events-none -z-10" />
+      <div className="absolute bottom-10 left-10 w-80 h-80 bg-[#F5C542]/10 rounded-full blur-3xl pointer-events-none -z-10" />
 
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           {/* Left Column: Headline, Bio, and CTAs */}
           <div className="lg:col-span-7 space-y-6 text-left">
             {/* Availability status badge */}
-            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#111521] border border-white/10 shadow-sm">
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#171A1D] border border-white/10 shadow-sm">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
               </span>
-              <span className="text-[#9BA3B8] font-mono">
+              <span className="text-[#A5A5A5] font-mono">
                 {profileData.availability}
               </span>
             </div>
 
             {/* Greeting */}
-            <p className="text-base sm:text-lg font-medium text-[#8B8DFF] flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-[#69E4F3]" />
+            <p className="text-base sm:text-lg font-medium text-[#F5C542] flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-[#F5F2E9]" />
               <span>Hey, I&apos;m {profileData.shortName}</span>
             </p>
 
             {/* Main Headline */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#F3F5FF] leading-[1.1]">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#F5F2E9] leading-[1.1]">
               I build{" "}
-              <span className="bg-gradient-to-r from-[#8B8DFF] via-[#A5A6FF] to-[#69E4F3] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#F5C542] via-[#F7D26A] to-[#F5F2E9] bg-clip-text text-transparent">
                 things for the web.
               </span>
             </h1>
 
             {/* Description */}
-            <p className="text-base sm:text-lg text-[#9BA3B8] leading-relaxed max-w-xl">
+            <p className="text-base sm:text-lg text-[#A5A5A5] leading-relaxed max-w-xl">
               Junior Frontend Developer specializing in{" "}
-              <strong className="text-[#F3F5FF] font-semibold">React.js</strong>,{" "}
-              <strong className="text-[#F3F5FF] font-semibold">Next.js</strong>,{" "}
-              <strong className="text-[#F3F5FF] font-semibold">TypeScript</strong>, and{" "}
-              <strong className="text-[#F3F5FF] font-semibold">Tailwind CSS</strong>.
-              Computer Science & Technology diploma student building responsive, user-friendly, and accessible web experiences.
+              <strong className="text-[#F5F2E9] font-semibold">React.js</strong>,{" "}
+              <strong className="text-[#F5F2E9] font-semibold">Next.js</strong>,{" "}
+              <strong className="text-[#F5F2E9] font-semibold">TypeScript</strong>, and{" "}
+              <strong className="text-[#F5F2E9] font-semibold">Tailwind CSS</strong>.
+              Computer Science & Technology diploma graduate building responsive, user-friendly, and full-stack web experiences.
             </p>
 
             {/* CTAs including Download Resume */}
@@ -82,7 +82,7 @@ export default function HeroSection() {
             </div>
 
             {/* Social links row */}
-            <div className="pt-4 flex items-center gap-4 text-[#9BA3B8]">
+            <div className="pt-4 flex items-center gap-4 text-[#A5A5A5]">
               <span className="text-xs uppercase tracking-wider font-mono text-white/40">
                 Connect:
               </span>
@@ -91,7 +91,7 @@ export default function HeroSection() {
                   href={profileData.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2 rounded-xl bg-[#111521] border border-white/5 hover:border-[#8B8DFF]/40 hover:text-white transition-all shadow-sm"
+                  className="p-2 rounded-xl bg-[#171A1D] border border-white/5 hover:border-[#F5C542]/40 hover:text-white transition-all shadow-sm"
                   aria-label="GitHub Profile"
                   title="GitHub"
                 >
@@ -103,7 +103,7 @@ export default function HeroSection() {
                   href={profileData.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2 rounded-xl bg-[#111521] border border-white/5 hover:border-[#69E4F3]/40 hover:text-white transition-all shadow-sm"
+                  className="p-2 rounded-xl bg-[#171A1D] border border-white/5 hover:border-[#F5F2E9]/40 hover:text-white transition-all shadow-sm"
                   aria-label="LinkedIn Profile"
                   title="LinkedIn"
                 >
@@ -115,7 +115,7 @@ export default function HeroSection() {
                   href={profileData.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2 rounded-xl bg-[#111521] border border-white/5 hover:border-emerald-500/40 hover:text-emerald-400 transition-all shadow-sm"
+                  className="p-2 rounded-xl bg-[#171A1D] border border-white/5 hover:border-emerald-500/40 hover:text-emerald-400 transition-all shadow-sm"
                   aria-label="Chat on WhatsApp"
                   title="WhatsApp"
                 >
@@ -125,7 +125,7 @@ export default function HeroSection() {
               {profileData.email && (
                 <a
                   href={`mailto:${profileData.email}`}
-                  className="p-2 rounded-xl bg-[#111521] border border-white/5 hover:border-[#8B8DFF]/40 hover:text-white transition-all shadow-sm"
+                  className="p-2 rounded-xl bg-[#171A1D] border border-white/5 hover:border-[#F5C542]/40 hover:text-white transition-all shadow-sm"
                   aria-label="Email Siam"
                   title="Email"
                 >
@@ -138,10 +138,10 @@ export default function HeroSection() {
           {/* Right Column: Premium Developer Showcase Card with Siam's Image */}
           <div className="lg:col-span-5 relative">
             {/* Ambient halo behind portrait card */}
-            <div className="absolute -inset-2 bg-gradient-to-r from-[#8B8DFF]/25 via-[#A5A6FF]/20 to-[#69E4F3]/25 rounded-3xl blur-2xl opacity-75 pointer-events-none" />
+            <div className="absolute -inset-2 bg-gradient-to-r from-[#F5C542]/25 via-[#F7D26A]/20 to-[#F5F2E9]/25 rounded-3xl blur-2xl opacity-75 pointer-events-none" />
 
             {/* Main Showcase Surface */}
-            <div className="relative rounded-3xl bg-[#0D1019] border border-white/[0.12] p-4 sm:p-5 shadow-[0_24px_50px_rgba(0,0,0,0.7)] group">
+            <div className="relative rounded-3xl bg-[#121417] border border-white/[0.12] p-4 sm:p-5 shadow-[0_24px_50px_rgba(0,0,0,0.7)] group">
               {/* Card Window Header */}
               <div className="flex items-center justify-between pb-3.5 mb-3.5 border-b border-white/[0.08]">
                 <div className="flex items-center gap-2">
@@ -149,8 +149,8 @@ export default function HeroSection() {
                   <span className="w-3 h-3 rounded-full bg-[#FFBD2E]/80" />
                   <span className="w-3 h-3 rounded-full bg-[#27C93F]/80" />
                 </div>
-                <div className="flex items-center gap-1.5 text-xs text-[#9BA3B8] font-mono">
-                  <span className="text-[#8B8DFF]">siam</span>
+                <div className="flex items-center gap-1.5 text-xs text-[#A5A5A5] font-mono">
+                  <span className="text-[#F5C542]">siam</span>
                   <span className="text-white/30">/</span>
                   <span>developer-profile</span>
                 </div>
@@ -161,7 +161,7 @@ export default function HeroSection() {
               </div>
 
               {/* Portrait Image Frame */}
-              <div className="relative w-full aspect-[4/4.6] rounded-2xl overflow-hidden border border-white/10 bg-[#111521]">
+              <div className="relative w-full aspect-[4/4.6] rounded-2xl overflow-hidden border border-white/10 bg-[#171A1D]">
                 <Image
                   src={profileData.avatarUrl}
                   alt={profileData.name}
@@ -172,11 +172,11 @@ export default function HeroSection() {
                 />
 
                 {/* Subtle dark gradient overlay at the base for contrast */}
-                <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#080A10] via-[#080A10]/70 to-transparent pointer-events-none" />
+                <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#0B0D0F] via-[#0B0D0F]/70 to-transparent pointer-events-none" />
 
                 {/* Overlaid pill: Status */}
                 <div className="absolute top-3.5 left-3.5">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#080A10]/85 backdrop-blur-md border border-emerald-500/30 text-emerald-300 shadow-md">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#0B0D0F]/85 backdrop-blur-md border border-emerald-500/30 text-emerald-300 shadow-md">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                     Open to Work
                   </span>
@@ -184,7 +184,7 @@ export default function HeroSection() {
 
                 {/* Overlaid pill: Next.js + React */}
                 <div className="absolute top-3.5 right-3.5">
-                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-[#080A10]/85 backdrop-blur-md border border-[#8B8DFF]/40 text-[#8B8DFF] shadow-md">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-mono font-medium bg-[#0B0D0F]/85 backdrop-blur-md border border-[#F5C542]/40 text-[#F5C542] shadow-md">
                     Next.js • React
                   </span>
                 </div>
@@ -195,14 +195,14 @@ export default function HeroSection() {
                     <h3 className="text-base sm:text-lg font-bold text-white drop-shadow-md">
                       {profileData.name}
                     </h3>
-                    <p className="text-xs text-[#69E4F3] font-medium flex items-center gap-1 drop-shadow-sm">
-                      <GraduationCap className="w-3.5 h-3.5" />
-                      Diploma in CST (Final Sem)
+                    <p className="text-xs text-[#F5F2E9] font-medium flex items-center gap-1 drop-shadow-sm">
+                      <GraduationCap className="w-3.5 h-3.5 text-[#F5C542]" />
+                      Diploma in CST • Completed
                     </p>
                   </div>
-                  <span className="text-[11px] font-mono text-[#9BA3B8] px-2 py-0.5 rounded-md bg-[#111521]/90 backdrop-blur-md border border-white/10 flex items-center gap-1">
-                    <MapPin className="w-3 h-3 text-[#8B8DFF]" />
-                    Feni, BD
+                  <span className="text-[11px] font-mono text-[#A5A5A5] px-2 py-0.5 rounded-md bg-[#171A1D]/90 backdrop-blur-md border border-[#303338] flex items-center gap-1">
+                    <MapPin className="w-3 h-3 text-[#F5C542]" />
+                    Dhaka, BD
                   </span>
                 </div>
               </div>
@@ -210,13 +210,13 @@ export default function HeroSection() {
               {/* Bottom Card Summary & Download Button */}
               <div className="pt-4 flex items-center justify-between gap-3 text-xs">
                 <div className="flex flex-wrap gap-1.5">
-                  <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#F3F5FF] font-mono text-[11px]">
+                  <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#F5F2E9] font-mono text-[11px]">
                     React.js
                   </span>
-                  <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#F3F5FF] font-mono text-[11px]">
+                  <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#F5F2E9] font-mono text-[11px]">
                     Next.js
                   </span>
-                  <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#F3F5FF] font-mono text-[11px]">
+                  <span className="px-2.5 py-1 rounded-lg bg-white/[0.04] border border-white/10 text-[#F5F2E9] font-mono text-[11px]">
                     TypeScript
                   </span>
                 </div>
@@ -228,7 +228,7 @@ export default function HeroSection() {
                   size="sm"
                   icon={Download}
                   iconPosition="left"
-                  className="text-xs border-[#8B8DFF]/30 hover:border-[#8B8DFF] hover:bg-[#8B8DFF]/10 text-[#F3F5FF]"
+                  className="text-xs border-[#F5C542]/30 hover:border-[#F5C542] hover:bg-[#F5C542]/10 text-[#F5F2E9]"
                 >
                   Resume
                 </Button>
@@ -236,10 +236,10 @@ export default function HeroSection() {
             </div>
 
             {/* Restrained floating technology badges */}
-            <div className="hidden sm:flex absolute -top-3 -right-3 px-3 py-1.5 rounded-xl bg-[#111521]/90 backdrop-blur-md border border-[#8B8DFF]/40 shadow-xl items-center gap-2 text-xs font-semibold text-[#8B8DFF]">
+            <div className="hidden sm:flex absolute -top-3 -right-3 px-3 py-1.5 rounded-xl bg-[#171A1D]/90 backdrop-blur-md border border-[#F5C542]/40 shadow-xl items-center gap-2 text-xs font-semibold text-[#F5C542]">
               <span>Next.js 16</span>
             </div>
-            <div className="hidden sm:flex absolute -bottom-3 -left-3 px-3 py-1.5 rounded-xl bg-[#111521]/90 backdrop-blur-md border border-[#69E4F3]/40 shadow-xl items-center gap-2 text-xs font-semibold text-[#69E4F3]">
+            <div className="hidden sm:flex absolute -bottom-3 -left-3 px-3 py-1.5 rounded-xl bg-[#171A1D]/90 backdrop-blur-md border border-[#F5F2E9]/40 shadow-xl items-center gap-2 text-xs font-semibold text-[#F5F2E9]">
               <span>React 19</span>
             </div>
           </div>

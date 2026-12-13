@@ -48,7 +48,7 @@ export const aboutData = {
     {
       period: "Education",
       title: "Diploma in Computer Science & Technology",
-      subtitle: "Feni Government Computer Institute, Feni, Bangladesh (Final Semester)",
+      subtitle: "Feni Government Computer Institute, Feni, Bangladesh (Completed)",
       description:
         "Studying core computing principles, algorithms, and web architecture at Feni Government Computer Institute. Built strong foundational proficiencies in responsive web development, semantic markup, and modern JavaScript.",
       tags: ["Computer Science", "Diploma Engineering", "HTML5", "CSS3", "JavaScript", "Git"],

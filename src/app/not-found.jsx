@@ -14,11 +14,11 @@ export default function NotFound() {
           <span>Error 404</span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#F3F5FF] mb-4">
+        <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#F5F2E9] mb-4">
           Page Not Found
         </h1>
 
-        <p className="text-base sm:text-lg text-[#9BA3B8] leading-relaxed mb-8">
+        <p className="text-base sm:text-lg text-[#A5A5A5] leading-relaxed mb-8">
           The page or project you are looking for might have been moved, renamed,
           or does not exist.
         </p>

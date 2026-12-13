@@ -9,7 +9,7 @@ export default function FeaturedProjects() {
   const featuredProjects = getFeaturedProjects();
 
   return (
-    <section className="py-20 bg-[#080A10] border-t border-white/[0.06] relative">
+    <section className="py-20 bg-[#0B0D0F] border-t border-white/[0.06] relative">
       <Container>
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <SectionHeading
